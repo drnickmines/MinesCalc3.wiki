@@ -12,13 +12,13 @@ We can multiply vectors by a real number (called a scalar), and this just scales
 
 # Vector Algebra
 
-Alegbraically, a vector is a list of numbers: $\vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\vec{v}=\left<2,4\right>$, the $x$-component is $2$ and the $y$-component is $4$. The components represent distances, so we can get back the geometric representation of the vector:
+Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4\right>$, the $x$-component is $2$ and the $y$-component is $4$. The components represent distances, so we can get back the geometric representation of the vector:
 
 We typically use an arrow over a letter or a bold letter to denote a vector. 
 
-Addition and subtraction with components is easy: $<>+<>=<>$.
+Addition and subtraction with components is easy: $\large <>+<>=<>$.
 
-Scalar multiplication is also easy: $3<>=<>$.
+Scalar multiplication is also easy: $\large 3<>=<>$.
 
 # Vector Miscellaneous
 
@@ -28,13 +28,13 @@ A vector with length 1 is called a _unit vector_, and we use a hat notation for 
 
 The following three unit vectors are called the _basis unit vectors_:
 
-* $\hat{i}=<1,0,0>$
-* $\hat{j}=<0,1,0>$
-* $\hat{k}=<0,1,0>$
+* $\large \hat{i}=<1,0,0>$
+* $\large \hat{j}=<0,1,0>$
+* $\large \hat{k}=<0,1,0>$
 
 The basis vectors provide us with an alternative notation for vectors (a notation preferred by physicists!):
 
-$$<2,3,-4>=2<1,0,0>+3<0,1,0>-4<0,0,1>=2\hat{i}+3\hat{j}-4\hat{k}$$
+$$\large <2,3,-4>=2<1,0,0>+3<0,1,0>-4<0,0,1>=2\hat{i}+3\hat{j}-4\hat{k}$$
 
 
 
