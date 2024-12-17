@@ -22,7 +22,7 @@ Scalar multiplication is also easy: $\large 3<>=<>$.
 
 # Vector Miscellaneous
 
-The length of a vector, also called its _magnitude_ is given by $\large |\vec{v}|=|<x,y,z>|=\sqrt{x^2+y^2+z^2}$.
+The length of a vector, also called its _magnitude_ is given by $\large |\vec{v}|=|\left<x,y,z\right>|=\sqrt{x^2+y^2+z^2}$.
 
 A vector with length 1 is called a _unit vector_, and we use a hat notation for this $\hat{x}$.
 
