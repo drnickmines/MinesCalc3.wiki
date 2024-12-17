@@ -32,6 +32,10 @@ The following three unit vectors are called the _basis unit vectors_:
 2. $\hat{j}=<0,1,0>$
 3. $\hat{k}=<0,1,0>$
 
+The basis vectors provide us with an alternative notation for vectors (a notation preferred by physicists!):
+
+$$<2,3,-4>=2<1,0,0>+3<0,1,0>-4<0,0,1>=2\hat{i}+3\hat{j}-4\hat{k}$$
+
 
 
 
