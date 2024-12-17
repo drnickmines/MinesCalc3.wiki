@@ -6,7 +6,7 @@ Vectors with the same legth and direction are called <ins>equivalent</ins>:
 
 Vectors in the same (or opposite) direction are called <ins>parallel</ins>:
 
-We can add and subtract vectors:
+We can add and subtract vectors (_click to see the video_):
 
 We can multiply vectors by a real number (called a scalar), and this just scales the vector:
 
