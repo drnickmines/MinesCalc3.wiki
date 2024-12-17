@@ -2,6 +2,8 @@
 
 Geometrically, a vector is an arrow with a length and direction:
 
+![download](https://github.com/user-attachments/assets/5ee82f21-a0c5-42a2-80a5-530bce69cd0a)
+
 Vectors with the same legth and direction are called <ins>equivalent</ins>:
 
 Vectors in the same (or opposite) direction are called <ins>parallel</ins>:
