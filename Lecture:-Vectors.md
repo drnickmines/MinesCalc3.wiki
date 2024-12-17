@@ -28,9 +28,9 @@ A vector with length 1 is called a _unit vector_, and we use a hat notation for 
 
 The following three unit vectors are called the _basis unit vectors_:
 
-1. $\hat{i}=<1,0,0>$
-2. $\hat{j}=<0,1,0>$
-3. $\hat{k}=<0,1,0>$
+* $\hat{i}=<1,0,0>$
+* $\hat{j}=<0,1,0>$
+* $\hat{k}=<0,1,0>$
 
 The basis vectors provide us with an alternative notation for vectors (a notation preferred by physicists!):
 
