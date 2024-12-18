@@ -49,6 +49,17 @@ The basis vectors provide us with an alternative notation for vectors (a notatio
 
 $$\large \left<2,3,-4\right>=2\left<1,0,0\right>+3\left<0,1,0\right>-4\left<0,0,1\right>=2\hat{i}+3\hat{j}-4\hat{k}$$
 
+# Section Outcomes:
+
+On HW and tests, students will be required to:
+* Add/subtract vectors and multiply by a scalar, both graphically and algebraically
+* Find the magnitude of a vector
+* Know the terms: component, magnitude, unit vector, parallel, equivalent vector
+
+# Other resources
+
+For more on vectors, see https://openstax.org/books/calculus-volume-3/pages/2-1-vectors-in-the-plane
+
 
 
 
