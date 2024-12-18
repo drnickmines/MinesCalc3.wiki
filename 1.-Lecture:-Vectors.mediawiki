@@ -14,7 +14,10 @@ Vectors in the same (or opposite) direction are called <ins>parallel</ins>:
 
 We can add and subtract vectors (_click on the image to see the video_):
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/J9EZGHcu3E8?si=gqPQpkDyZ7KcwXqE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/VIDEO_ID" 
+        frameborder="0" allowfullscreen>
+</iframe>
 
 We can multiply vectors by a real number (called a scalar), and this just scales the vector:
 
