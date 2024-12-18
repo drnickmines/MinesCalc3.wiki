@@ -21,29 +21,29 @@ We can multiply vectors by a real number (called a scalar), and this just scales
 
 # Vector Algebra
 
-Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4\right>$, the $x$-component is $2$ and the $y$-component is $4$. The components represent distances, so we can get back the geometric representation of the vector:
+Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4\right>$, the $ x$-component is $2$ and the $y$-component is $4$. The components represent distances, so we can get back the geometric representation of the vector:
 
 We typically use an arrow over a letter or a bold letter to denote a vector. 
 
-Addition and subtraction with components is easy: $\large <>+<>=<>$.
+Addition and subtraction with components is easy: $\large \left<2,-7\right>+\left<1,-5\right>=\left<3,-2\right>$.
 
-Scalar multiplication is also easy: $\large 3<>=<>$.
+Scalar multiplication is also easy: $\large 3\left<6,-1\right>=\left<18,-3\right>$.
 
 # Vector Miscellaneous
 
-The length of a vector, also called its _magnitude_ is given by $\large |\vec{v}|=|\left<x,y,z\right>|=\sqrt{x^2+y^2+z^2}$.
+The length of a vector, also called its <u>magnitude<\u> is given by $\large |\vec{v}|=|\left<x,y,z\right>|=\sqrt{x^2+y^2+z^2}$.
 
-A vector with length 1 is called a _unit vector_, and we use a hat notation for this $\hat{x}$.
+A vector with length 1 is called a <u>unit vector<\u>, and we use a hat notation for this $\hat{x}$.
 
 The following three unit vectors are called the _basis unit vectors_:
 
-* $\large \hat{i}=<1,0,0>$
-* $\large \hat{j}=<0,1,0>$
-* $\large \hat{k}=<0,1,0>$
+* $\large \hat{i}=\left<1,0,0\right>$
+* $\large \hat{j}=\left<0,1,0\right>$
+* $\large \hat{k}=\left<0,1,0\right>$
 
 The basis vectors provide us with an alternative notation for vectors (a notation preferred by physicists!):
 
-$$\large <2,3,-4>=2<1,0,0>+3<0,1,0>-4<0,0,1>=2\hat{i}+3\hat{j}-4\hat{k}$$
+$$\large \left<2,3,-4\right>=2\left<1,0,0\right>+3\left<0,1,0\right>-4\left<0,0,1\right>=2\hat{i}+3\hat{j}-4\hat{k}$$
 
 
 
