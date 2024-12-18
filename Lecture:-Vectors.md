@@ -2,15 +2,22 @@
 
 Geometrically, a vector is an arrow with a length and direction:
 
-![download](https://github.com/user-attachments/assets/5ee82f21-a0c5-42a2-80a5-530bce69cd0a)
+![vectors_1](https://github.com/user-attachments/assets/b0f4fba8-943c-46bc-80de-cfd27ee00a90)
 
 Vectors with the same legth and direction are called <ins>equivalent</ins>:
 
+![vectors_2](https://github.com/user-attachments/assets/b890420e-699d-47f0-a621-d866eb367c4e)
+
 Vectors in the same (or opposite) direction are called <ins>parallel</ins>:
+
+![vectors_3](https://github.com/user-attachments/assets/1406f81e-cb74-4ddb-8a73-a03bd4e9b389)
 
 We can add and subtract vectors (_click on the image to see the video_):
 
 We can multiply vectors by a real number (called a scalar), and this just scales the vector:
+
+
+![vectors_4](https://github.com/user-attachments/assets/f2d058a6-2093-44d6-87e9-769f763f04a5)
 
 # Vector Algebra
 
