@@ -31,11 +31,11 @@ Scalar multiplication is also easy: $\large 3\left<6,-1\right>=\left<18,-3\right
 
 # Vector Miscellaneous
 
-The length of a vector, also called its <u>magnitude<\u> is given by $\large |\vec{v}|=|\left<x,y,z\right>|=\sqrt{x^2+y^2+z^2}$.
+The length of a vector, also called its <u>magnitude</u> is given by $\large |\vec{v}|=|\left<x,y,z\right>|=\sqrt{x^2+y^2+z^2}$.
 
-A vector with length 1 is called a <u>unit vector<\u>, and we use a hat notation for this $\hat{x}$.
+A vector with length 1 is called a <u>unit vector</u>, and we use a hat notation for this $\hat{x}$.
 
-The following three unit vectors are called the _basis unit vectors_:
+The following three unit vectors are called the <u>basis unit vectors</u>:
 
 * $\large \hat{i}=\left<1,0,0\right>$
 * $\large \hat{j}=\left<0,1,0\right>$
