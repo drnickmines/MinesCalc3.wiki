@@ -19,6 +19,10 @@ We can multiply vectors by a real number (called a scalar), and this just scales
 
 ![vectors_4](https://github.com/user-attachments/assets/f2d058a6-2093-44d6-87e9-769f763f04a5)
 
+All of this is true for vectors in 3D as well:
+
+![3dvector](https://github.com/user-attachments/assets/85f056f5-bc03-4ebf-b2b0-0f9a32480b8d)
+
 # Vector Algebra
 
 Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4,-5\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4,-5\right>$, the $x$-component is 2, the $y$-component is 4, and the $z$-component is $-5$. The components represent distances along the axes, so we can get back the geometric representation of the vector:
