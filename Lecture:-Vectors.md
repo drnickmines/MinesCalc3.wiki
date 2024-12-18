@@ -21,7 +21,7 @@ We can multiply vectors by a real number (called a scalar), and this just scales
 
 # Vector Algebra
 
-Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4\right>$, the $ x$-component is $2$ and the $y$-component is $4$. The components represent distances, so we can get back the geometric representation of the vector:
+Alegbraically, a vector is a list of numbers: $\large \vec{v}=\left<2,4\right>$. The numbers are called components. In the vector $\large \vec{v}=\left<2,4\right>$, the $x$-component is 2 and the $y$-component is 4. The components represent distances, so we can get back the geometric representation of the vector:
 
 We typically use an arrow over a letter or a bold letter to denote a vector. 
 
