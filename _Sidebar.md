@@ -1,4 +1,4 @@
-MATH298
+# MATH298
  
 [Home Page](https://github.com/drnickmines/MinesCalc3/wiki)
 
