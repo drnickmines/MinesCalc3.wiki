@@ -8,3 +8,6 @@
 [Dot and Cross Product](https://github.com/drnickmines/MinesCalc3/wiki/2.-Dot-and-Cross-Products)
 
 [Components and Projections](https://github.com/drnickmines/MinesCalc3/wiki/3.-Components-and-Projections)
+
+# Curves
+[Vector Valued Functions](https://github.com/drnickmines/MinesCalc3/wiki/5.-Vector-Valued-Functions)
