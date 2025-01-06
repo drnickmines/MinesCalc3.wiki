@@ -9,5 +9,7 @@
 
 [Components and Projections](https://github.com/drnickmines/MinesCalc3/wiki/3.-Components-and-Projections)
 
+[Vector Wrap Up](https://github.com/drnickmines/MinesCalc3/wiki/4.-Vector-Wrap-Up)
+
 # Curves
 [Vector Valued Functions](https://github.com/drnickmines/MinesCalc3/wiki/5.-Vector-Valued-Functions)
