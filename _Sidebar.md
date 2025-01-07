@@ -13,3 +13,5 @@
 
 # Curves
 [Vector Valued Functions](https://github.com/drnickmines/MinesCalc3/wiki/5.-Vector-Valued-Functions)
+
+[Calculus of Vector Valued Functions](https://github.com/drnickmines/MinesCalc3/wiki/6.-Calculus-of-Vector-Valued-Functions)
