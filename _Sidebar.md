@@ -17,3 +17,7 @@
 [Calculus of Vector Valued Functions](https://github.com/drnickmines/MinesCalc3/wiki/6.-Calculus-of-Vector-Valued-Functions)
 
 [Kepler's Laws of Orbital Motion](https://github.com/drnickmines/MinesCalc3/wiki/7.-Kepler's-Laws)
+
+[Line Integrals](https://github.com/drnickmines/MinesCalc3/wiki/8.-Line-Integrals)
+
+# Surfaces and Solids
