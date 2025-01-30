@@ -23,3 +23,5 @@
 # Surfaces and Solids
 
 [Planes and Cylinders](https://github.com/drnickmines/MinesCalc3/wiki/10.-Surfaces:-planes-and-cylinders)
+
+[Quadric Srufaces](https://github.com/drnickmines/MinesCalc3/wiki/11.-Quadric-Surfaces)
