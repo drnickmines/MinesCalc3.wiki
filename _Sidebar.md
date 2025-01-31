@@ -27,3 +27,5 @@
 [Quadric Surfaces](https://github.com/drnickmines/MinesCalc3/wiki/11.-Quadric-Surfaces)
 
 [Multivariable functions](https://github.com/drnickmines/MinesCalc3/wiki/12.-Multivariable-functions)
+
+[Partial Derivatives](https://github.com/drnickmines/MinesCalc3/wiki/13.-Partial-Derivatives)
