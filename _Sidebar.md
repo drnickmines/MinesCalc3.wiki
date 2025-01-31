@@ -24,4 +24,6 @@
 
 [Planes and Cylinders](https://github.com/drnickmines/MinesCalc3/wiki/10.-Surfaces:-planes-and-cylinders)
 
-[Quadric Srufaces](https://github.com/drnickmines/MinesCalc3/wiki/11.-Quadric-Surfaces)
+[Quadric Surfaces](https://github.com/drnickmines/MinesCalc3/wiki/11.-Quadric-Surfaces)
+
+[Multivariable functions](https://github.com/drnickmines/MinesCalc3/wiki/12.-Multivariable-functions)
