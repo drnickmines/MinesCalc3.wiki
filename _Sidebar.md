@@ -29,3 +29,5 @@
 [Multivariable functions](https://github.com/drnickmines/MinesCalc3/wiki/12.-Multivariable-functions)
 
 [Partial Derivatives](https://github.com/drnickmines/MinesCalc3/wiki/13.-Partial-Derivatives)
+
+[Gradient and Directional Derivative](https://github.com/drnickmines/MinesCalc3/wiki/14.-Gradient-and-Directional-Derivatives)
