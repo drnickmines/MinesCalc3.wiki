@@ -31,3 +31,5 @@
 [Partial Derivatives](https://github.com/drnickmines/MinesCalc3/wiki/13.-Partial-Derivatives)
 
 [Gradient and Directional Derivative](https://github.com/drnickmines/MinesCalc3/wiki/14.-Gradient-and-Directional-Derivatives)
+
+[The Chain Rule](https://github.com/drnickmines/MinesCalc3/wiki/15.-The-Chain-Rule)
