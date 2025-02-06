@@ -33,3 +33,5 @@
 [Gradient and Directional Derivative](https://github.com/drnickmines/MinesCalc3/wiki/14.-Gradient-and-Directional-Derivatives)
 
 [The Chain Rule](https://github.com/drnickmines/MinesCalc3/wiki/15.-The-Chain-Rule)
+
+[The Tangent Plane](https://github.com/drnickmines/MinesCalc3/wiki/16.-Tangent-Planes-and-Taylor-Polynomials)
