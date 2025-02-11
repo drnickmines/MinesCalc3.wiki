@@ -38,3 +38,7 @@
 [The Chain Rule](https://github.com/drnickmines/MinesCalc3/wiki/15.-The-Chain-Rule)
 
 [The Tangent Plane](https://github.com/drnickmines/MinesCalc3/wiki/16.-Tangent-Planes-and-Taylor-Polynomials)
+
+## Optimization
+
+[The 2nd Derivative Test](https://github.com/drnickmines/MinesCalc3/wiki/17.-Optimization-and-the-2nd-derivative-test)
