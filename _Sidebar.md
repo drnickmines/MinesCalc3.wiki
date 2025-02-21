@@ -46,3 +46,5 @@
 [Constrained Optimization](https://github.com/drnickmines/MinesCalc3/wiki/18.-Constrained-Optimization)
 
 [Gradient Descent Optimization](https://github.com/drnickmines/MinesCalc3/wiki/19.-Gradient-Descent-Optimization)
+
+[Least Squares Best Fitting Line](https://github.com/drnickmines/MinesCalc3/wiki/20.-Least-Squares-Error-and-the-Best-Fitting-Line)
