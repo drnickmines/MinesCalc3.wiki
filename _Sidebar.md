@@ -44,3 +44,5 @@
 [The 2nd Derivative Test](https://github.com/drnickmines/MinesCalc3/wiki/17.-Optimization-and-the-2nd-derivative-test)
 
 [Constrained Optimization](https://github.com/drnickmines/MinesCalc3/wiki/18.-Constrained-Optimization)
+
+[Gradient Descent Optimization](https://github.com/drnickmines/MinesCalc3/wiki/19.-Gradient-Descent-Optimization)
