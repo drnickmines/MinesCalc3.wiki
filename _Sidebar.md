@@ -52,3 +52,5 @@
 ## Integration
 
 [Double Integrals on Rectangular Regions](https://github.com/drnickmines/MinesCalc3/wiki/21.-Double-Integrals)
+
+[Double Integrals on General Domains](https://github.com/drnickmines/MinesCalc3/wiki/22.-Double-Integrals-over-General-Regions)
