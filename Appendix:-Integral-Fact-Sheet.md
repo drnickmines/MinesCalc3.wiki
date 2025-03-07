@@ -9,5 +9,13 @@
 * If $\large \rho(x,y)$ is a mass density of a plate with shape $\large R$, then $\large \iint_R \rho(x,y) dA$ is a total mass. 
 
 # Triple Integrals
+* $\large \iiint_D 1 dV$ is the volume of the region $\large D$.
+* The average value of a function $\large f(x,y,z)$ on the region $\large D$ is $\large \frac{1}{Volume(D)}\iiint_D f(x,y,z) dV$.
+* If $\large \rho(x,y,z)$ is a mass density of a solid with shape $\large D$, then $\large \iiint_D \rho(x,y,z) dV$ is a total mass. 
 
 # Line Integrals 
+* $\large \int_{C}1 ds = \int_a^b|\vec{r'}(t)|dt$ is the length of the curve $\large C$ from $\large a$ to $\large b$ (called the <ins>arc length</ins> of $\large C$).
+* The average value of the function $\large f$ on the curve $\large C$ is $\large \displaystyle \frac{\int_C f ds}{\int_C 1 ds}$ (the average is the integral divided by the length of the curve).
+* If $\large f$ represents a density (charge density, mass density, etc.), then $\large \int_a^b f(x,y,z)ds$ is the total amount (of charge, mass, etc.) on the curve $\large C$. 
+
+# Surface Integrals (Coming soon!)
