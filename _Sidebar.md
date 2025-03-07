@@ -55,6 +55,8 @@
 
 [Double Integrals on General Domains](https://github.com/drnickmines/MinesCalc3/wiki/22.-Double-Integrals-over-General-Regions)
 
+[Double Integrals in Polar Coordinates](https://github.com/drnickmines/MinesCalc3/wiki/23.-Polar-Coordinates-and-Double-Integrals)
+
 [Triple Integrals](https://github.com/drnickmines/MinesCalc3/wiki/24.-Triple-Integrals)
 
 # Appendix
