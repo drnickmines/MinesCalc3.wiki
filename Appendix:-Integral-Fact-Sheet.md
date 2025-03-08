@@ -9,6 +9,7 @@
 * If $\large \rho(x,y)$ is a mass density of a plate with shape $\large R$, then $\large \iint_R \rho(x,y) dA$ is a total mass. 
 
 # Triple Integrals
+* In general, $\large \iiint_D f(x,y,z) dV$ does not represent anything particular from a geometric point of view.
 * $\large \iiint_D 1 dV$ is the volume of the region $\large D$.
 * The average value of a function $\large f(x,y,z)$ on the region $\large D$ is $\large \frac{1}{Volume(D)}\iiint_D f(x,y,z) dV$.
 * If $\large \rho(x,y,z)$ is a mass density of a solid with shape $\large D$, then $\large \iiint_D \rho(x,y,z) dV$ is a total mass. 
