@@ -6,7 +6,7 @@ We've seen that we can integrate a mass density and find a total mass. We can al
 x_{CM}=&\frac{\iiint_D x\rho(x,y,z)\, dV}{\text{Mass}}\\
 y_{CM}=&\frac{\iiint_D y\rho(x,y,z)\, dV}{\text{Mass}}\\
 z_{CM}=&\frac{\iiint_D z\rho(x,y,z)\, dV}{\text{Mass}}\\
-\text{Mass }=&\iiint_\rho(x,y,z)\, dV\\
+\text{Mass }=&\iiint_D\rho(x,y,z)\, dV\\
 \end{split}
 ```
 
