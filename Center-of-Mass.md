@@ -8,3 +8,17 @@ y_{CM}=\frac{\iiint_D y\rho(x,y,z)\, dV}{\iiint \rho(x,y,z)\, dV}\\
 z_{CM}=\frac{\iiint_D z\rho(x,y,z)\, dV}{\iiint \rho(x,y,z)\, dV}\\
 \end{split}
 ```
+
+So, that's a lot of integrals...the good news is that the set up (the endpoints of integration) is the same for each of the four integrals above. Here's a video with an example:
+
+# Tomorrow's class:
+* Practice setting up and evaluating triple integrals representing center of mass.
+
+# Section Outcomes:
+
+I can:
+* Set up and evaluate triple integrals representing center of mass.
+
+# Other resources
+
+For more on these integrals, see https://openstax.org/books/calculus-volume-3/pages/5-6-calculating-centers-of-mass-and-moments-of-inertia
