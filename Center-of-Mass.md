@@ -1,4 +1,4 @@
-We've seen that we can integrate a mass density and find a total mass. We can also use multiple integrals to find the <ins>center of mass<ins> of a solid. If $\large \rho(x,y,z)$ is a mass density, then the coordinates of the center of mass of the solid are:
+We've seen that we can integrate a mass density and find a total mass. We can also use multiple integrals to find the <ins>center of mass</ins> of a solid. If $\large \rho(x,y,z)$ is a mass density, then the coordinates $\large \left(x_{CM},y_{CM},z_{CM}\right)$ of the center of mass of the solid are:
 
 ```math
 \large 
