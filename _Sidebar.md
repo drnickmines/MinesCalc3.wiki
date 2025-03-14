@@ -59,6 +59,8 @@
 
 [Triple Integrals](https://github.com/drnickmines/MinesCalc3/wiki/24.-Triple-Integrals)
 
+[Triple Integrals in Cylindrical/Spherical Coordinates](https://github.com/drnickmines/MinesCalc3/wiki/25.-Triple-Integrals-in-Cylindrical-and-Spherical-Coordinates)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
