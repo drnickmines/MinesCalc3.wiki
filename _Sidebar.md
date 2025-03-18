@@ -61,6 +61,8 @@
 
 [Triple Integrals in Cylindrical/Spherical Coordinates](https://github.com/drnickmines/MinesCalc3/wiki/25.-Triple-Integrals-in-Cylindrical-and-Spherical-Coordinates)
 
+[Center of Mass](https://github.com/drnickmines/MinesCalc3/wiki/26.-Center-of-Mass)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
