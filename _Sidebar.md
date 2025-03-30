@@ -63,7 +63,7 @@
 
 [Center of Mass](https://github.com/drnickmines/MinesCalc3/wiki/26.-Center-of-Mass)
 
-[Surface Parametrization](https://github.com/drnickmines/MinesCalc3/wiki/27.-Surface-Parameterization)
+[Surface Parameterization](https://github.com/drnickmines/MinesCalc3/wiki/27.-Surface-Parameterization)
 
 # Appendix
 
