@@ -22,3 +22,4 @@
 # Surface Integrals
 * $\large \iint_S 1 dS$ is the surface area of $\large S$
 * If $\large \rho(x,y,z)$ is a density on the surface, $\large \iint_S \rho(x,y,z) dS$ is the total amount (mass, charge, etc.).
+* The average value of a function $\large f(x,y,z)$ on a surface $\large S$ is $\large \displaystyle \frac{\iint_S f(x,y,z) dS}{\iint_S 1 dS}$
