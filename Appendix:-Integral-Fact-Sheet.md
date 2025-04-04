@@ -20,5 +20,5 @@
 * If $\large f$ represents a density (charge density, mass density, etc.), then $\large \int_a^b f(x,y,z)ds$ is the total amount (of charge, mass, etc.) on the curve $\large C$. 
 
 # Surface Integrals
-* $\large \iint_S 1\, dS$ is the surface area of $\large S$
-* If $\large \rho(x,y,z)$ is a density on the surface, $\large \iint_S \rho(x,y,z)\, dS$ is the total amount (mass, charge, etc.).
+* $\large \iint_S 1 dS$ is the surface area of $\large S$
+* If $\large \rho(x,y,z)$ is a density on the surface, $\large \iint_S \rho(x,y,z) dS$ is the total amount (mass, charge, etc.).
