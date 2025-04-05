@@ -67,6 +67,8 @@
 
 [Surface Integrals](https://github.com/drnickmines/MinesCalc3/wiki/28.-Surface-Integrals)
 
+# Vector Fields
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
