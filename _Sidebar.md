@@ -29,7 +29,7 @@
 
 [Multivariable functions](https://github.com/drnickmines/MinesCalc3/wiki/12.-Multivariable-functions)
 
-## Derivatives
+## Derivatives on surfaces
 
 [Partial Derivatives](https://github.com/drnickmines/MinesCalc3/wiki/13.-Partial-Derivatives)
 
@@ -49,7 +49,7 @@
 
 [Least Squares Best Fitting Line](https://github.com/drnickmines/MinesCalc3/wiki/20.-Least-Squares-Error-and-the-Best-Fitting-Line)
 
-## Integration
+## Integration with surfaces
 
 [Double Integrals on Rectangular Regions](https://github.com/drnickmines/MinesCalc3/wiki/21.-Double-Integrals)
 
