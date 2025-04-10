@@ -71,6 +71,8 @@
 
 [Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/29.-Vector-Fields)
 
+[Divergence and Curl](https://github.com/drnickmines/MinesCalc3/wiki/30.-Divergence-and-Curl)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
