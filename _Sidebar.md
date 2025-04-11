@@ -73,6 +73,8 @@
 
 [Divergence and Curl](https://github.com/drnickmines/MinesCalc3/wiki/30.-Divergence-and-Curl)
 
+[Conservative Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/31.-Conservative-Vector-Fields)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
