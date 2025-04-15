@@ -18,6 +18,7 @@
 * $\large \int_{C}1 ds = \int_a^b|\vec{r'}(t)|dt$ is the length of the curve $\large C$ from $\large a$ to $\large b$ (called the <ins>arc length</ins> of $\large C$).
 * The average value of the function $\large f$ on the curve $\large C$ is $\large \displaystyle \frac{\int_C f ds}{\int_C 1 ds}$ (the average is the integral divided by the length of the curve).
 * If $\large f$ represents a density (charge density, mass density, etc.), then $\large \int_a^b f(x,y,z)ds$ is the total amount (of charge, mass, etc.) on the curve $\large C$. 
+* The line integral over a vector field $\large \int_C\vec{F}\cdot d\vec{s}$ represents the work done in moving an object through the force field $\large \vec{F}$ along the curve $\large C$.
 
 # Surface Integrals
 * $\large \iint_S 1 dS$ is the surface area of $\large S$
