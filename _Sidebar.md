@@ -75,6 +75,8 @@
 
 [Conservative Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/31.-Conservative-Vector-Fields)
 
+[Line Integrals in Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/32.-Line-Integrals-in-Vector-Fields)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
