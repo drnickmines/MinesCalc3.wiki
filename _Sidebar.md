@@ -77,6 +77,8 @@
 
 [Line Integrals in Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/32.-Line-Integrals-in-Vector-Fields)
 
+[Fundamental Theorem of Line Integrals](https://github.com/drnickmines/MinesCalc3/wiki/33.-Fundamental-Theorem-of-Line-Integrals)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
