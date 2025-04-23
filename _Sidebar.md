@@ -81,6 +81,8 @@
 
 [Surface Integrals of Vector Fields](https://github.com/drnickmines/MinesCalc3/wiki/34.-Surface-Integrals-of-Vector-Fields-(Flux))
 
+[The Vector Calculus Theorems](https://github.com/drnickmines/MinesCalc3/wiki/35.-The-Vector-Calculus-Theorems)
+
 # Appendix
 
 [Integral Fact Sheet](https://github.com/drnickmines/MinesCalc3/wiki/Appendix:-Integral-Fact-Sheet)
